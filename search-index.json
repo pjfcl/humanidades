@@ -1,13 +1,5 @@
 [
   {
-    "title": "20261029_intro.md",
-    "category": "sobre",
-    "summary": "Breve apresentação deste site e seu autor.",
-    "tags": "",
-    "url": "/sobre/20261029_intro.html",
-    "content": "  ## **Sobre o Scriptorium** O Scriptorium Digital (scriptorium.paulolopes.org) é um jardim de pensamento e arquivo de notas interligadas, cultivado à margem do fluxo acelerado das redes sociais. Estruturado entre Sementes, Colheitas e Tinturas, este espaço destila a intersecção entre a prática culinária, a teoria crítica das humanidades e a soberania tecnológica, reunindo ensaios, narrativas e ar"
-  },
-  {
     "title": "20150119_Configuração de IP para redes privadas.md",
     "category": "oficina",
     "summary": "RESUMO DOS ENDEREÇOS; CLASSES e Mascaras de rede por defefeito",
@@ -32,14 +24,6 @@
     "content": "  A comunidade que forma o [Projeto Debian](http://www.fr.debian.org/) tem por objectivo criar um [S.O. livre](http://www.fr.debian.org/intro/free).  Este sistema operacional chama-se [Debian GNU/Linux](http://www.fr.debian.org/intro/about), ou simplesmente [Debian](http://www.fr.debian.org/releases/stable/).  As ferramentas que formam o S.O. surgem do P[rojeto GNU](http://www.gnu.org/home.pt.html"
   },
   {
-    "title": "20261026_A_semana_de_trabalho.md",
-    "category": "escola",
-    "summary": "Crítica cultural da semana de trabalho.",
-    "tags": "Estudos Culturais",
-    "url": "/escola/20261026_A_semana_de_trabalho.html",
-    "content": " --- Title: 'A semana de trabalho ' Date: '2026-10-26' Category: 'Estudos Culturais' Summary: 'Crítica cultural da semana de trabalho.'  ---  ## crítica cultural ### 1. Objeto escolhido O objeto cultural selecionado é a semana de trabalho, entendida como a norma institucional de distribuição do tempo que os indivíduos dedicam ao seu labor profissional. Essa norma estabelece a quantidade e a forma "
-  },
-  {
     "title": "20261015_Saloia, de Nuno Ribeiro.md",
     "category": "escola",
     "summary": " Crítica cultural ao videoclipe musical 'A Saloia', de Nuno Ribeiro.",
@@ -48,11 +32,27 @@
     "content": " --- Title: ' A Saloia, de Nuno Ribeiro' Date: '2026-10-15' Category: 'Estudos Culturais' Summary: ' Crítica cultural ao videoclipe musical 'A Saloia', de Nuno Ribeiro.'   ---  ## Crítica cultural ao videoclipe musical 'A Saloia', de Nuno Ribeiro.  <iframe src='https://www.youtube-nocookie.com/embed/0M9RE9AMGAw' style='position: relative; top: 0; left: 0; width: 100%; height: 100%; border: 0;' all"
   },
   {
+    "title": "20261026_A_semana_de_trabalho.md",
+    "category": "escola",
+    "summary": "Crítica cultural da semana de trabalho.",
+    "tags": "Estudos Culturais",
+    "url": "/escola/20261026_A_semana_de_trabalho.html",
+    "content": " --- Title: 'A semana de trabalho ' Date: '2026-10-26' Category: 'Estudos Culturais' Summary: 'Crítica cultural da semana de trabalho.'  ---  ## crítica cultural ### 1. Objeto escolhido O objeto cultural selecionado é a semana de trabalho, entendida como a norma institucional de distribuição do tempo que os indivíduos dedicam ao seu labor profissional. Essa norma estabelece a quantidade e a forma "
+  },
+  {
     "title": "20261001_A Viragem de Birmingham.md",
     "category": "escola",
     "summary": "Recepção da Mensagem na Cultura Ordinária. Universidade de Birmingham; Richard Hoggart, Raymond Williams e Stuart Hall; CCCS  - Centre for Contemporary Cultural Studies",
     "tags": "Estudos Culturais",
     "url": "/escola/20261001_A Viragem de Birmingham.html",
     "content": "  ## Recepção da Mensagem na Cultura Ordinária.  Fundada na década de 1960 na Universidade de Birmingham por figuras como Richard Hoggart, Raymond Williams e, mais tarde, Stuart Hall, o **CCCS  (*Centre for Contemporary Cultural Studies*)** promoveu uma verdadeira revolução no modo de pensar a cultura. Frente ao pessimismo determinista da Escola de Frankfurt — que via na cultura de consumo uma máq"
+  },
+  {
+    "title": "20261029_intro.md",
+    "category": "sobre",
+    "summary": "Breve apresentação deste site e seu autor.",
+    "tags": "",
+    "url": "/sobre/20261029_intro.html",
+    "content": "  ## **Sobre o Scriptorium** O Scriptorium Digital (scriptorium.paulolopes.org) é um jardim de pensamento e arquivo de notas interligadas, cultivado à margem do fluxo acelerado das redes sociais. Estruturado entre Sementes, Colheitas e Tinturas, este espaço destila a intersecção entre a prática culinária, a teoria crítica das humanidades e a soberania tecnológica, reunindo ensaios, narrativas e ar"
   }
 ]
