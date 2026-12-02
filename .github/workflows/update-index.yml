@@ -6,6 +6,9 @@ on:
       - main
     paths:
       - 'md/**/*.md'
+      - 'generate_manifest.ss'
+      - 'generate_index.ss'
+  workflow_dispatch:
 
 jobs:
   build:
@@ -24,11 +27,17 @@ jobs:
           scheme --script generate_manifest.ss
           scheme --script generate_index.ss
 
-      - name: Publicar alterações no Repositório (Commit Forçado)
+      - name: Validar JSONs gerados
+        run: |
+          python3 -m json.tool manifest.json > /dev/null
+          python3 -m json.tool manifest-all.json > /dev/null
+          python3 -m json.tool search-index.json > /dev/null
+
+      - name: Publicar alterações no Repositório
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add manifest.json manifest-all.json search-index.json
+          git add -f manifest.json manifest-all.json search-index.json
           git status
           git diff --staged --quiet || git commit -m "Auto-atualização de manifestos e search-index.json via Chez Scheme [skip ci]"
           git push
