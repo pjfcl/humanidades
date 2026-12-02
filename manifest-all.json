@@ -1,6 +1,14 @@
 {
   "artigos": [
     {
+      "path": "/md/corpus/semente/20261202_Representacao.md",
+      "section": "corpus",
+      "subfolder": "semente",
+      "category": "semente",
+      "tags": "",
+      "slug": "20261202_Representacao"
+    },
+    {
       "path": "/md/corpus/semente/20261129_AsCoisasQueFazemos.md",
       "section": "corpus",
       "subfolder": "semente",
