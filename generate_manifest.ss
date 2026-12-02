@@ -1,113 +1,34 @@
-;; Script Chez Scheme Definitivo para Varredura Recursiva e Geração de Manifesto Duplo com Tags (Inline e Listas)
+;; Script Chez Scheme para Varredura Recursiva e Geração de Manifesto Duplo (manifest.json e manifest-all.json)
 ;; Scriptorium Digital - paulolopes.org
 (import (chezscheme))
 
 (define (read-file-string filepath)
-  (let ((p (open-input-file filepath)))
-    (let loop ((chars '()) (c (read-char p)))
-      (if (eof-object? c)
-          (begin (close-input-port p) (list->string (reverse chars)))
-          (loop (cons c chars) (read-char p))))))
+  (guard (con [else #f])
+    (call-with-input-file filepath
+      (lambda (p) (get-string-all p)))))
 
-(define (strip-cr s)
+(define (strip-bom-and-cr s)
   (let* ((len (string-length s))
+         (start (if (and (> len 0) (char=? (string-ref s 0) #\xFEFF)) 1 0))
          (out (open-output-string)))
-    (let loop ((i 0))
+    (let loop ((i start))
       (if (= i len)
           (get-output-string out)
           (let ((c (string-ref s i)))
-            (if (not (char=? c #\return))
-                (write-char c out))
+            (unless (char=? c #\return)
+              (write-char c out))
             (loop (+ i 1)))))))
 
-(define (extract-yaml-key content key)
-  (let* ((clean-content (strip-cr content))
-         (lines (let loop ((str clean-content) (line '()) (acc '()))
-                  (if (string=? str "")
-                      (reverse (cons (list->string (reverse line)) acc))
-                      (let ((c (string-ref str 0))
-                            (rest (substring str 1 (string-length str))))
-                        (if (char=? c #\newline)
-                            (loop rest '() (cons (list->string (reverse line)) acc))
-                            (loop rest (cons c line) acc))))))
-         (key-prefix (string-append key ":")))
-    (let find-val ((lst lines))
-      (if (null? lst)
-          #f
-          (let ((line (string-trim-both (car lst))))
-            (if (and (>= (string-length line) (string-length key-prefix))
-                     (string=? (substring line 0 (string-length key-prefix)) key-prefix))
-                (let* ((val (string-trim-both (substring line (string-length key-prefix) (string-length line))))
-                       (len (string-length val)))
-                  (cond
-                    ((and (> len 1)
-                          (or (and (char=? (string-ref val 0) #\") (char=? (string-ref val (- len 1)) #\"))
-                              (and (char=? (string-ref val 0) #\') (char=? (string-ref val (- len 1)) #\'))))
-                     (substring val 1 (- len 1)))
-                    (else val)))
-                (find-val (cdr lst))))))))
-
-;; Extractor robusto de tags (suporta formato inline e listas multilinhas com hifens)
-(define (extract-tags content)
-  (let* ((clean (strip-cr content))
-         (lines (let loop ((str clean) (line '()) (acc '()))
-                  (if (string=? str "")
-                      (reverse (cons (list->string (reverse line)) acc))
-                      (let ((c (string-ref str 0))
-                            (rest (substring str 1 (string-length str))))
-                        (if (char=? c #\newline)
-                            (loop rest '() (cons (list->string (reverse line)) acc))
-                            (loop rest (cons c line) acc)))))))
-    (let loop ((lst lines) (collecting? #f) (acc '()))
-      (if (null? lst)
-          (string-join (reverse acc) ", ")
-          (let* ((raw (car lst))
-                 (trimmed (string-trim-both raw)))
-            (cond
-              ;; Se detetarmos "tags:" ou "tag:" sozinhos na linha
-              ((or (string=? trimmed "tags:")
-                   (string=? trimmed "tag:"))
-               (loop (cdr lst) #t acc))
-              ;; Se detetarmos uma tag inline (ex: tags: aforismos)
-              ((and (not collecting?)
-                    (or (and (>= (string-length trimmed) 5) (string=? (substring trimmed 0 5) "tags:"))
-                        (and (>= (string-length trimmed) 4) (string=? (substring trimmed 0 4) "tag:"))))
-               (let* ((prefix-len (if (string=? (substring trimmed 0 5) "tags:") 5 4))
-                      (val (string-trim-both (substring trimmed prefix-len (string-length trimmed)))))
-                 (if (> (string-length val) 0)
-                     (loop (cdr lst) #f (cons val acc))
-                     (loop (cdr lst) #t acc))))
-              ;; Se estamos a recolher itens de lista com "-"
-              (collecting?
-               (cond
-                 ;; Se a linha começa com "-", extraímos o valor
-                 ((and (> (string-length trimmed) 0) (char=? (string-ref trimmed 0) #\-))
-                  (let* ((item (string-trim-both (substring trimmed 1 (string-length trimmed))))
-                         ;; limpar aspas se existirem
-                         (clean-item (let ((len (string-length item)))
-                                       (cond
-                                         ((and (> len 1)
-                                               (or (and (char=? (string-ref item 0) #\") (char=? (string-ref item (- len 1)) #\"))
-                                                   (and (char=? (string-ref item 0) #\') (char=? (string-ref item (- len 1)) #\'))))
-                                          (substring item 1 (- len 1)))
-                                         (else item)))))
-                    (loop (cdr lst) #t (cons clean-item acc))))
-                 ;; Se a linha está vazia, continuamos a recolher
-                 ((string=? trimmed "")
-                  (loop (cdr lst) #t acc))
-                 ;; Se encontramos outra chave, paramos a recolha e retornamos
-                 (else
-                  (string-join (reverse acc) ", "))))
-              (else
-               (loop (cdr lst) collecting? acc))))))))
-
-(define (string-join lst delimiter)
-  (if (null? lst)
-      ""
-      (let loop ((rest (cdr lst)) (acc (car lst)))
-        (if (null? rest)
-            acc
-            (loop (cdr rest) (string-append acc delimiter (car rest)))))))
+(define (split-lines str)
+  (let ((len (string-length str)))
+    (let loop ((i 0) (start 0) (acc '()))
+      (cond
+        ((= i len)
+         (reverse (cons (substring str start len) acc)))
+        ((char=? (string-ref str i) #\newline)
+         (loop (+ i 1) (+ i 1) (cons (substring str start i) acc)))
+        (else
+         (loop (+ i 1) start acc))))))
 
 (define (string-trim-both s)
   (let* ((len (string-length s))
@@ -120,6 +41,218 @@
                     (loop (- i 1))
                     (+ i 1)))))
     (substring s start end)))
+
+(define (strip-quotes s)
+  (let* ((t (string-trim-both s))
+         (len (string-length t)))
+    (if (and (>= len 2)
+             (or (and (char=? (string-ref t 0) #\") (char=? (string-ref t (- len 1)) #\"))
+                 (and (char=? (string-ref t 0) #\') (char=? (string-ref t (- len 1)) #\'))))
+        (substring t 1 (- len 1))
+        t)))
+
+(define (string-join lst delimiter)
+  (if (null? lst)
+      ""
+      (let loop ((rest (cdr lst)) (acc (car lst)))
+        (if (null? rest)
+            acc
+            (loop (cdr rest) (string-append acc delimiter (car rest)))))))
+
+(define (string-index str ch)
+  (let ((len (string-length str)))
+    (let loop ((i 0))
+      (cond
+        ((= i len) #f)
+        ((char=? (string-ref str i) ch) i)
+        (else (loop (+ i 1)))))))
+
+(define (string-split-char str ch)
+  (let ((len (string-length str)))
+    (let loop ((i 0) (start 0) (acc '()))
+      (cond
+        ((= i len)
+         (reverse (cons (substring str start len) acc)))
+        ((char=? (string-ref str i) ch)
+         (loop (+ i 1) (+ i 1) (cons (substring str start i) acc)))
+        (else
+         (loop (+ i 1) start acc))))))
+
+(define (string-prefix? prefix str)
+  (let ((plen (string-length prefix))
+        (slen (string-length str)))
+    (and (>= slen plen)
+         (string=? prefix (substring str 0 plen)))))
+
+(define (string-suffix? suffix str)
+  (let ((slen (string-length suffix))
+        (len (string-length str)))
+    (and (>= len slen)
+         (string=? suffix (substring str (- len slen) len)))))
+
+;; Separa linhas do frontmatter YAML (entre o primeiro --- e o segundo ---) e corpo do texto
+(define (split-frontmatter-and-body content)
+  (let ((lines (split-lines (strip-bom-and-cr content))))
+    (let skip-leading ((lst lines))
+      (cond
+        ((null? lst) (cons '() lines))
+        ((string=? (string-trim-both (car lst)) "")
+         (skip-leading (cdr lst)))
+        ((string=? (string-trim-both (car lst)) "---")
+         (let collect ((rest (cdr lst)) (fm '()))
+           (cond
+             ((null? rest) (cons '() lines))
+             ((string=? (string-trim-both (car rest)) "---")
+              (cons (reverse fm) (cdr rest)))
+             (else
+              (collect (cdr rest) (cons (car rest) fm))))))
+        (else
+         (cons '() lines))))))
+
+;; Extrai chave YAML (suporta valores inline e primeiro elemento de lista YAML)
+(define (extract-fm-key fm-lines target-key)
+  (let loop ((lst fm-lines))
+    (if (null? lst)
+        #f
+        (let* ((raw (car lst))
+               (trimmed (string-trim-both raw))
+               (colon-idx (string-index trimmed #\:)))
+          (if (and colon-idx
+                   (not (string-prefix? "-" trimmed)))
+              (let ((k (string-trim-both (substring trimmed 0 colon-idx)))
+                    (v (strip-quotes (substring trimmed (+ colon-idx 1) (string-length trimmed)))))
+                (if (string-ci=? k target-key)
+                    (if (not (string=? v ""))
+                        v
+                        ;; Tenta apanhar o primeiro item caso seja uma lista YAML
+                        (let list-loop ((sub (cdr lst)))
+                          (if (null? sub)
+                              ""
+                              (let ((st (string-trim-both (car sub))))
+                                (cond
+                                  ((string=? st "") (list-loop (cdr sub)))
+                                  ((string-prefix? "-" st)
+                                   (strip-quotes (substring st 1 (string-length st))))
+                                  (else ""))))))
+                    (loop (cdr lst))))
+              (loop (cdr lst)))))))
+
+;; Extrai lista de tags (inline com vírgulas ou lista YAML multilinha) dentro do frontmatter
+(define (extract-fm-tags fm-lines)
+  (let loop ((lst fm-lines) (collecting? #f) (acc '()))
+    (if (null? lst)
+        (string-join (reverse acc) ", ")
+        (let* ((trimmed (string-trim-both (car lst)))
+               (colon-idx (string-index trimmed #\:)))
+          (cond
+            (collecting?
+             (cond
+               ((string=? trimmed "")
+                (loop (cdr lst) #t acc))
+               ((string-prefix? "-" trimmed)
+                (let ((item (strip-quotes (substring trimmed 1 (string-length trimmed)))))
+                  (if (string=? item "")
+                      (loop (cdr lst) #t acc)
+                      (loop (cdr lst) #t (cons item acc)))))
+               (else
+                (string-join (reverse acc) ", "))))
+            ((and colon-idx
+                  (not (string-prefix? "-" trimmed))
+                  (let ((k (string-trim-both (substring trimmed 0 colon-idx))))
+                    (or (string-ci=? k "tags") (string-ci=? k "tag"))))
+             (let ((val (string-trim-both (substring trimmed (+ colon-idx 1) (string-length trimmed)))))
+               (if (string=? val "")
+                   (loop (cdr lst) #t acc)
+                   (let* ((parts (string-split-char val #\,))
+                          (cleaned (filter (lambda (s) (not (string=? s "")))
+                                           (map strip-quotes parts))))
+                     (string-join cleaned ", ")))))
+            (else
+             (loop (cdr lst) #f acc)))))))
+
+(define (all-digits? s)
+  (let ((len (string-length s)))
+    (and (> len 0)
+         (let loop ((i 0))
+           (or (= i len)
+               (and (char-numeric? (string-ref s i))
+                    (loop (+ i 1))))))))
+
+(define (pad2 s)
+  (if (= (string-length s) 1)
+      (string-append "0" s)
+      s))
+
+;; Normaliza datas para ISO YYYY-MM-DD (suporta YYYY-MM-DD, YYYY-M-D, DD-MM-YYYY)
+(define (normalize-date raw-date slug)
+  (let ((d (string-trim-both (or raw-date ""))))
+    (let ((parts (string-split-char d #\-)))
+      (cond
+        ((and (= (length parts) 3)
+              (= (string-length (car parts)) 4)
+              (all-digits? (car parts))
+              (all-digits? (cadr parts))
+              (all-digits? (caddr parts)))
+         (string-append (car parts) "-" (pad2 (cadr parts)) "-" (pad2 (caddr parts))))
+        ((and (= (length parts) 3)
+              (= (string-length (caddr parts)) 4)
+              (all-digits? (car parts))
+              (all-digits? (cadr parts))
+              (all-digits? (caddr parts)))
+         (string-append (caddr parts) "-" (pad2 (cadr parts)) "-" (pad2 (car parts))))
+        ;; Fallback a partir do prefixo do slug: YYYY-MM-DD_... ou YYYYMMDD_...
+        ((and (>= (string-length slug) 10)
+              (char=? (string-ref slug 4) #\-)
+              (char=? (string-ref slug 7) #\-))
+         (substring slug 0 10))
+        ((and (>= (string-length slug) 8)
+              (all-digits? (substring slug 0 8)))
+         (string-append (substring slug 0 4) "-"
+                        (substring slug 4 6) "-"
+                        (substring slug 6 8)))
+        (else "")))))
+
+(define (slug->fallback-title slug)
+  (let* ((underscore-idx (string-index slug #\_))
+         (raw (if underscore-idx
+                  (substring slug (+ underscore-idx 1) (string-length slug))
+                  slug))
+         (len (string-length raw))
+         (out (open-output-string)))
+    (let loop ((i 0))
+      (if (= i len)
+          (let ((res (string-trim-both (get-output-string out))))
+            (if (> (string-length res) 0)
+                (string-append (string (char-upcase (string-ref res 0)))
+                               (substring res 1 (string-length res)))
+                slug))
+          (let ((c (string-ref raw i)))
+            (write-char (if (or (char=? c #\-) (char=? c #\_)) #\space c) out)
+            (loop (+ i 1)))))))
+
+(define (extract-body-excerpt body-lines max-chars)
+  (let* ((non-heading
+          (filter (lambda (l)
+                    (let ((t (string-trim-both l)))
+                      (and (not (string=? t ""))
+                           (not (string-prefix? "#" t))
+                           (not (string-prefix? "<" t))
+                           (not (string=? t "---")))))
+                  body-lines))
+         (joined (string-join (map string-trim-both non-heading) " "))
+         (len (string-length joined)))
+    (cond
+      ((= len 0) "")
+      ((<= len max-chars) joined)
+      (else (string-append (substring joined 0 max-chars) "...")))))
+
+(define (first-non-empty . vals)
+  (let loop ((lst vals))
+    (cond
+      ((null? lst) "")
+      ((and (string? (car lst)) (not (string=? (string-trim-both (car lst)) "")))
+       (string-trim-both (car lst)))
+      (else (loop (cdr lst))))))
 
 (define (scan-directory dir base-section subfolder-name acc)
   (if (file-directory? dir)
@@ -134,121 +267,134 @@
                   ((file-directory? path)
                    (loop (cdr lst) (scan-directory path base-section item-str current-acc)))
                   ((file-regular? path)
-                   (let ((len (string-length item-str)))
-                     (if (and (> len 3)
-                              (string=? (substring item-str (- len 3) len) ".md"))
-                         (let* ((slug (substring item-str 0 (- len 3)))
-                                (web-path (string-append "/" path)))
-                           (if (string=? slug "teste")
-                               (loop (cdr lst) current-acc)
-                               (let* ((file-content (try-read-file path))
-                                      (yaml-cat (and file-content (extract-yaml-key file-content "category")))
-                                      (yaml-type (and file-content (extract-yaml-key file-content "type")))
-                                      (yaml-tags (and file-content (extract-tags file-content)))
-                                      (effective-cat 
-                                       (cond
-                                         (yaml-cat (string-downcase yaml-cat))
-                                         (yaml-type (string-downcase yaml-type))
-                                         ((not (string=? subfolder-name "")) (string-downcase subfolder-name))
-                                         ((string=? base-section "corpus") "colheita")
-                                         (else base-section)))
-                                      (effective-tags (if yaml-tags yaml-tags "")))
-                                 (begin
-                                   (printf "Ficheiro detetado: ~a [sec: ~a, sub: ~a, cat: ~a, tags: ~a]\n" path base-section subfolder-name effective-cat effective-tags)
-                                   (loop (cdr lst)
-                                         (cons (list
-                                                 (cons 'path web-path)
-                                                 (cons 'section base-section)
-                                                 (cons 'subfolder subfolder-name)
-                                                 (cons 'category effective-cat)
-                                                 (cons 'tags effective-tags)
-                                                 (cons 'slug slug))
-                                               current-acc))))))
-                         (loop (cdr lst) current-acc))))
+                   (if (string-suffix? ".md" item-str)
+                       (let* ((len (string-length item-str))
+                              (slug (substring item-str 0 (- len 3)))
+                              (web-path (string-append "/" path)))
+                         (if (string=? slug "teste")
+                             (loop (cdr lst) current-acc)
+                             (let* ((file-content (or (read-file-string path) ""))
+                                    (split (split-frontmatter-and-body file-content))
+                                    (fm-lines (car split))
+                                    (body-lines (cdr split))
+                                    (fm-title (extract-fm-key fm-lines "title"))
+                                    (title (first-non-empty fm-title (slug->fallback-title slug)))
+                                    (fm-date (first-non-empty
+                                               (extract-fm-key fm-lines "date")
+                                               (extract-fm-key fm-lines "published")
+                                               (extract-fm-key fm-lines "created")))
+                                    (norm-date (normalize-date fm-date slug))
+                                    (fm-summary (extract-fm-key fm-lines "summary"))
+                                    (fm-desc (extract-fm-key fm-lines "description"))
+                                    (summary (first-non-empty fm-summary fm-desc (extract-body-excerpt body-lines 140)))
+                                    (image (first-non-empty
+                                             (extract-fm-key fm-lines "image")
+                                             (extract-fm-key fm-lines "cover")
+                                             (extract-fm-key fm-lines "thumbnail")))
+                                    (yaml-cat (extract-fm-key fm-lines "category"))
+                                    (yaml-type (extract-fm-key fm-lines "type"))
+                                    (effective-cat
+                                     (string-downcase
+                                      (first-non-empty
+                                        yaml-cat
+                                        yaml-type
+                                        subfolder-name
+                                        (if (string=? base-section "corpus") "colheita" base-section))))
+                                    (effective-tags (extract-fm-tags fm-lines)))
+                               (printf "Ficheiro detetado: ~a [sec: ~a, sub: ~a, cat: ~a, date: ~a]~n"
+                                       path base-section subfolder-name effective-cat norm-date)
+                               (loop (cdr lst)
+                                     (cons (list
+                                             (cons 'path web-path)
+                                             (cons 'slug slug)
+                                             (cons 'section base-section)
+                                             (cons 'subfolder subfolder-name)
+                                             (cons 'category effective-cat)
+                                             (cons 'tags effective-tags)
+                                             (cons 'title title)
+                                             (cons 'date norm-date)
+                                             (cons 'summary summary)
+                                             (cons 'image image))
+                                           current-acc)))))
+                       (loop (cdr lst) current-acc)))
                   (else (loop (cdr lst) current-acc)))))))
       acc))
+
+(define (entry-date a) (cdr (assoc 'date a)))
+(define (entry-slug a) (cdr (assoc 'slug a)))
+
+(define (entry>? a b)
+  (let ((da (entry-date a))
+        (db (entry-date b)))
+    (cond
+      ((string>? da db) #t)
+      ((string<? da db) #f)
+      (else (string>? (entry-slug a) (entry-slug b))))))
 
 (define (get-unique-categories entries)
   (let loop ((lst entries) (acc '()))
     (if (null? lst)
         (reverse acc)
-        (let* ((entry (car lst))
-               (cat (cdr (assoc 'category entry))))
+        (let ((cat (cdr (assoc 'category (car lst)))))
           (if (member cat acc)
               (loop (cdr lst) acc)
               (loop (cdr lst) (cons cat acc)))))))
 
+(define (write-manifest-file filename entries)
+  (call-with-output-file filename
+    (lambda (p)
+      (fprintf p "{\n  \"artigos\": [\n")
+      (let loop ((lst entries) (first? #t))
+        (unless (null? lst)
+          (let ((entry (car lst)))
+            (unless first? (fprintf p ",\n"))
+            (fprintf p "    {\n      \"path\": ~s,\n      \"slug\": ~s,\n      \"section\": ~s,\n      \"subfolder\": ~s,\n      \"category\": ~s,\n      \"tags\": ~s,\n      \"title\": ~s,\n      \"date\": ~s,\n      \"summary\": ~s,\n      \"image\": ~s\n    }"
+                     (cdr (assoc 'path entry))
+                     (cdr (assoc 'slug entry))
+                     (cdr (assoc 'section entry))
+                     (cdr (assoc 'subfolder entry))
+                     (cdr (assoc 'category entry))
+                     (cdr (assoc 'tags entry))
+                     (cdr (assoc 'title entry))
+                     (cdr (assoc 'date entry))
+                     (cdr (assoc 'summary entry))
+                     (cdr (assoc 'image entry))))
+          (loop (cdr lst) #f)))
+      (fprintf p "\n  ]\n}\n"))
+    'replace))
+
 (define (generate-manifest)
-  (printf "A iniciar varredura recursiva completa do Scriptorium em Chez Scheme...\n")
+  (printf "A iniciar varredura recursiva completa do Scriptorium em Chez Scheme...~n")
   (let ((entries '()))
-    (let ((target-sections '("corpus" "oficina" "escola" "sobre")))
-      (for-each
-        (lambda (sec)
-          (let ((dir-path (string-append "md/" sec)))
-            (set! entries (scan-directory dir-path sec "" entries))))
-        target-sections))
+    (for-each
+      (lambda (sec)
+        (set! entries (scan-directory (string-append "md/" sec) sec "" entries)))
+      '("corpus" "oficina" "escola" "sobre"))
 
-    (let ((sorted-entries
-           (sort (lambda (a b)
-                   (string>? (cdr (assoc 'slug a)) (cdr (assoc 'slug b))))
-                 entries)))
-
-      (call-with-output-file "manifest-all.json"
-        (lambda (p)
-          (fprintf p "{\n  \"artigos\": [\n")
-          (let loop ((lst sorted-entries) (first? #t))
-            (if (null? lst)
-                #f
-                (let ((entry (car lst)))
-                  (if (not first?) (fprintf p ",\n") #f)
-                  (fprintf p "    {\n      \"path\": ~s,\n      \"section\": ~s,\n      \"subfolder\": ~s,\n      \"category\": ~s,\n      \"tags\": ~s,\n      \"slug\": ~s\n    }"
-                           (cdr (assoc 'path entry))
-                           (cdr (assoc 'section entry))
-                           (cdr (assoc 'subfolder entry))
-                           (cdr (assoc 'category entry))
-                           (cdr (assoc 'tags entry))
-                           (cdr (assoc 'slug entry)))
-                  (loop (cdr lst) #f))))
-          (fprintf p "\n  ]\n}\n"))
-        'replace)
-      (printf "manifest-all.json gerado com sucesso com tags completas!\n")
+    (let ((sorted-entries (sort entry>? entries)))
+      (write-manifest-file "manifest-all.json" sorted-entries)
+      (printf "manifest-all.json gerado com sucesso (~a artigos)!~n" (length sorted-entries))
 
       (let* ((categories (get-unique-categories sorted-entries))
              (light-entries
-              (apply append
-                     (map (lambda (cat)
-                            (let ((cat-entries (filter (lambda (e) (string=? (cdr (assoc 'category e)) cat)) sorted-entries)))
-                              (let take-first ((lst cat-entries) (n 1))
-                                (if (or (null? lst) (= n 0))
-                                    '()
-                                    (cons (car lst) (take-first (cdr lst) (- n 1)))))))
-                          categories))))
+              (let loop ((cats categories) (used-slugs '()) (acc '()))
+                (if (null? cats)
+                    (sort entry>? acc)
+                    (let* ((cat (car cats))
+                           (match (let find-first ((lst sorted-entries))
+                                    (cond
+                                      ((null? lst) #f)
+                                      ((and (string=? (cdr (assoc 'category (car lst))) cat)
+                                            (not (member (entry-slug (car lst)) used-slugs)))
+                                       (car lst))
+                                      (else (find-first (cdr lst)))))))
+                      (if match
+                          (loop (cdr cats)
+                                (cons (entry-slug match) used-slugs)
+                                (cons match acc))
+                          (loop (cdr cats) used-slugs acc)))))))
+        (write-manifest-file "manifest.json" light-entries)
+        (printf "manifest.json leve gerado com sucesso (~a artigos)!~n" (length light-entries))))))
 
-        (call-with-output-file "manifest.json"
-          (lambda (p)
-            (fprintf p "{\n  \"artigos\": [\n")
-            (let loop ((lst light-entries) (first? #t))
-              (if (null? lst)
-                  #f
-                  (let ((entry (car lst)))
-                    (if (not first?) (fprintf p ",\n") #f)
-                    (fprintf p "    {\n      \"path\": ~s,\n      \"section\": ~s,\n      \"subfolder\": ~s,\n      \"category\": ~s,\n      \"slug\": ~s\n    }"
-                             (cdr (assoc 'path entry))
-                             (cdr (assoc 'section entry))
-                             (cdr (assoc 'subfolder entry))
-                             (cdr (assoc 'category entry))
-                             (cdr (assoc 'slug entry)))
-                    (loop (cdr lst) #f))))
-            (fprintf p "\n  ]\n}\n"))
-          'replace)
-        (printf "manifest.json leve gerado com sucesso!\n")))))
-
-(define (try-read-file filepath)
-  (guard (con [else #f])
-    (read-file-string filepath)))
-
-(define (safe-run)
-  (guard (con [else (begin (display "Erro fatal na geração dos manifestos.\n") (exit 255))])
-    (generate-manifest)))
-
-(safe-run)
+(guard (con [else (begin (display "Erro fatal na geração dos manifestos.\n") (print-condition con) (exit 255))])
+  (generate-manifest))
