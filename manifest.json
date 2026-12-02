@@ -2,73 +2,111 @@
   "artigos": [
     {
       "path": "/md/corpus/semente/20261202_Representacao.md",
+      "slug": "20261202_Representacao",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
-      "slug": "20261202_Representacao"
+      "tags": "",
+      "title": "A representação",
+      "date": "2026-12-02",
+      "summary": "Em que consiste a Representação nos Estudos Culturais.",
+      "image": ""
     },
     {
       "path": "/md/sobre/20261029_intro.md",
+      "slug": "20261029_intro",
       "section": "sobre",
       "subfolder": "",
       "category": "sobre",
-      "slug": "20261029_intro"
+      "tags": "",
+      "title": "De Volta ao Centro",
+      "date": "2026-11-06",
+      "summary": "Breve apresentação deste site e seu autor.",
+      "image": ""
     },
     {
       "path": "/md/escola/20261026_A_semana_de_trabalho.md",
-      "section": "escola",
-      "subfolder": "",
-      "category": "escola",
-      "slug": "20261026_A_semana_de_trabalho"
-    },
-    {
-      "path": "/md/corpus/colheita/20261016_Alguns problemas das redes sociais.md",
-      "section": "corpus",
-      "subfolder": "colheita",
-      "category": "colheita",
-      "slug": "20261016_Alguns problemas das redes sociais"
-    },
-    {
-      "path": "/md/escola/20261001_A Viragem de Birmingham.md",
+      "slug": "20261026_A_semana_de_trabalho",
       "section": "escola",
       "subfolder": "",
       "category": "estudos culturais",
-      "slug": "20261001_A Viragem de Birmingham"
+      "tags": "",
+      "title": "A semana de trabalho",
+      "date": "2026-10-26",
+      "summary": "Crítica cultural da semana de trabalho.",
+      "image": ""
+    },
+    {
+      "path": "/md/corpus/colheita/20261016_Alguns problemas das redes sociais.md",
+      "slug": "20261016_Alguns problemas das redes sociais",
+      "section": "corpus",
+      "subfolder": "colheita",
+      "category": "colheita",
+      "tags": "alienação, Estudos Culturais, indústria cultural, resistência, trabalho digital",
+      "title": "Alguns problemas das redes sociais",
+      "date": "2026-10-16",
+      "summary": "Considerações acerca das redes sociais e da sua problemática.",
+      "image": "redes1.jpg"
     },
     {
       "path": "/md/corpus/tintura/20261001_A Economia do Capital Cultural.md",
+      "slug": "20261001_A Economia do Capital Cultural",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
-      "slug": "20261001_A Economia do Capital Cultural"
+      "tags": "alienação, artífice, capital cultural, cultura, Estudos Culturais, ética, pensamento, Pierre Bourdieu, Raymond Williams, Stuart Hall",
+      "title": "A Economia do Capital Cultural",
+      "date": "2026-10-01",
+      "summary": "Carta fictícia a um artífice explicando em que consiste o capital cultural.",
+      "image": "CartaArtifice.jpg"
     },
     {
       "path": "/md/oficina/CCS/20260929_Estudos Críticos do Código_ A Hermenêutica do Software.md",
+      "slug": "20260929_Estudos Críticos do Código_ A Hermenêutica do Software",
       "section": "oficina",
       "subfolder": "CCS",
       "category": "cccs",
-      "slug": "20260929_Estudos Críticos do Código_ A Hermenêutica do Software"
+      "tags": "Critical Code Studies, Estudos Culturais, humanidades digitais, software",
+      "title": "Estudos Críticos do Código: A Hermenêutica do Software",
+      "date": "2026-09-29",
+      "summary": "Os Estudos Críticos do Código (Critical Code Studies — CCS) constituem um campo interdisciplinar dedicado à interpretação do código informático",
+      "image": "CriticalCodeStudies.png"
     },
     {
       "path": "/md/oficina/HD/20260920_Oficina.md",
+      "slug": "20260920_Oficina",
       "section": "oficina",
       "subfolder": "HD",
       "category": "humanidades digitais",
-      "slug": "20260920_Oficina"
+      "tags": "",
+      "title": "Oficina",
+      "date": "2026-09-20",
+      "summary": "Fundamentos da linguagem natural, da linguagem artificial e da linguagem informática; campos de estudo das Humanidades Digitais; alguns recursos.",
+      "image": ""
     },
     {
       "path": "/md/escola/EstudosLiterarios/20190809_Modos de Discurso e Géneros Literários.md",
+      "slug": "20190809_Modos de Discurso e Géneros Literários",
       "section": "escola",
       "subfolder": "EstudosLiterarios",
-      "category": "",
-      "slug": "20190809_Modos de Discurso e Géneros Literários"
+      "category": "estudos literários",
+      "tags": "estudos literários, humanidades",
+      "title": "Modos de Discurso e Géneros Literários",
+      "date": "2019-08-09",
+      "summary": "Os modos são categorias de discurso, abstractas e constantes ao longo da história, usualmente entendidas como modos lírico, narrativo ou dramático.",
+      "image": ""
     },
     {
       "path": "/md/oficina/20150119_Configuração de IP para redes privadas.md",
+      "slug": "20150119_Configuração de IP para redes privadas",
       "section": "oficina",
       "subfolder": "",
       "category": "oficina",
-      "slug": "20150119_Configuração de IP para redes privadas"
+      "tags": "network",
+      "title": "Configuração de IP para redes privadas",
+      "date": "2015-01-19",
+      "summary": "RESUMO DOS ENDEREÇOS; CLASSES e Mascaras de rede por defefeito",
+      "image": ""
     }
   ]
 }

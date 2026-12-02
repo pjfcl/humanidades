@@ -2,475 +2,711 @@
   "artigos": [
     {
       "path": "/md/corpus/semente/20261202_Representacao.md",
+      "slug": "20261202_Representacao",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "",
-      "slug": "20261202_Representacao"
+      "title": "A representação",
+      "date": "2026-12-02",
+      "summary": "Em que consiste a Representação nos Estudos Culturais.",
+      "image": ""
     },
     {
       "path": "/md/corpus/semente/20261129_AsCoisasQueFazemos.md",
+      "slug": "20261129_AsCoisasQueFazemos",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "",
-      "slug": "20261129_AsCoisasQueFazemos"
+      "title": "As coisas que fazemos",
+      "date": "2026-11-29",
+      "summary": "> As coisas que fazemos todos os dias não são apenas gestos neutros ou mecânicos — elas carregam história e modos de ver o mundo.",
+      "image": ""
     },
     {
       "path": "/md/corpus/semente/20261112_IA_asCapitalismDestination.md",
+      "slug": "20261112_IA_asCapitalismDestination",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
-      "tags": "\"citação\"",
-      "slug": "20261112_IA_asCapitalismDestination"
-    },
-    {
-      "path": "/md/corpus/semente/20261102_Memorias_da_Plantacao.md",
-      "section": "corpus",
-      "subfolder": "semente",
-      "category": "semente",
-      "tags": "",
-      "slug": "20261102_Memorias_da_Plantacao"
+      "tags": "citação",
+      "title": "IA como destino capitalista",
+      "date": "2026-11-12",
+      "summary": "Citação de Arundhati Roy na revista equator.",
+      "image": ""
     },
     {
       "path": "/md/sobre/20261029_intro.md",
+      "slug": "20261029_intro",
       "section": "sobre",
       "subfolder": "",
       "category": "sobre",
       "tags": "",
-      "slug": "20261029_intro"
+      "title": "De Volta ao Centro",
+      "date": "2026-11-06",
+      "summary": "Breve apresentação deste site e seu autor.",
+      "image": ""
+    },
+    {
+      "path": "/md/corpus/semente/20261102_Memorias_da_Plantacao.md",
+      "slug": "20261102_Memorias_da_Plantacao",
+      "section": "corpus",
+      "subfolder": "semente",
+      "category": "semente",
+      "tags": "",
+      "title": "Memórias da Plantação, por Grada Kilomba",
+      "date": "2026-11-02",
+      "summary": "anti-racismo: escutar a voz dos negros",
+      "image": ""
     },
     {
       "path": "/md/escola/20261026_A_semana_de_trabalho.md",
+      "slug": "20261026_A_semana_de_trabalho",
       "section": "escola",
       "subfolder": "",
-      "category": "escola",
+      "category": "estudos culturais",
       "tags": "",
-      "slug": "20261026_A_semana_de_trabalho"
+      "title": "A semana de trabalho",
+      "date": "2026-10-26",
+      "summary": "Crítica cultural da semana de trabalho.",
+      "image": ""
     },
     {
       "path": "/md/corpus/semente/20261022_In_All_Chaos.md",
+      "slug": "20261022_In_All_Chaos",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "",
-      "slug": "20261022_In_All_Chaos"
+      "title": "In All Chaos",
+      "date": "2026-10-22",
+      "summary": "Aforismo de Jung sobre o caos.",
+      "image": ""
     },
     {
       "path": "/md/corpus/semente/20261022_Agenda para Nómada Europeu de Esquerda.md",
+      "slug": "20261022_Agenda para Nómada Europeu de Esquerda",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
-      "tags": "europa, greves, --",
-      "slug": "20261022_Agenda para Nómada Europeu de Esquerda"
+      "tags": "europa, greves",
+      "title": "Agenda para Nómada Europeu de Esquerda",
+      "date": "2026-10-22",
+      "summary": "Mapeamento de resistências na Europa.",
+      "image": ""
     },
     {
       "path": "/md/corpus/semente/20261017_arte-e-social.md",
+      "slug": "20261017_arte-e-social",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "",
-      "slug": "20261017_arte-e-social"
+      "title": "A Arte é Social",
+      "date": "2026-10-17",
+      "summary": "Reflexão em torno da inevitabilidade social da criação artística, mesmo quando situada num suposto isolamento.",
+      "image": ""
     },
     {
       "path": "/md/corpus/colheita/20261016_Alguns problemas das redes sociais.md",
+      "slug": "20261016_Alguns problemas das redes sociais",
       "section": "corpus",
       "subfolder": "colheita",
       "category": "colheita",
       "tags": "alienação, Estudos Culturais, indústria cultural, resistência, trabalho digital",
-      "slug": "20261016_Alguns problemas das redes sociais"
+      "title": "Alguns problemas das redes sociais",
+      "date": "2026-10-16",
+      "summary": "Considerações acerca das redes sociais e da sua problemática.",
+      "image": "redes1.jpg"
     },
     {
       "path": "/md/escola/20261015_Saloia, de Nuno Ribeiro.md",
+      "slug": "20261015_Saloia, de Nuno Ribeiro",
       "section": "escola",
       "subfolder": "",
-      "category": "escola",
+      "category": "estudos culturais",
       "tags": "",
-      "slug": "20261015_Saloia, de Nuno Ribeiro"
+      "title": "A Saloia, de Nuno Ribeiro",
+      "date": "2026-10-15",
+      "summary": "Crítica cultural ao videoclipe musical 'A Saloia', de Nuno Ribeiro.",
+      "image": ""
     },
     {
       "path": "/md/escola/20261001_A Viragem de Birmingham.md",
+      "slug": "20261001_A Viragem de Birmingham",
       "section": "escola",
       "subfolder": "",
       "category": "estudos culturais",
       "tags": "agência, Antonio Gramsci, autonomia, CCCS, codificação/decodificação, cultura ordinária, Escola de Birmingham, estrutura de sentimento, Estudos Culturais, hegemonia, materialismo cultural, modo de vida inteiro, Raymond Williams, recepção, resistência simbólica, Richard Hoggart, Stuart Hall",
-      "slug": "20261001_A Viragem de Birmingham"
+      "title": "A Viragem de Birmingham",
+      "date": "2026-10-01",
+      "summary": "Recepção da Mensagem na Cultura Ordinária. Universidade de Birmingham; Richard Hoggart, Raymond Williams e Stuart Hall; CCCS  - Centre for Contemporary Cultural Studies",
+      "image": "cccs-240x240.jpg"
     },
     {
       "path": "/md/corpus/tintura/20261001_A Economia do Capital Cultural.md",
+      "slug": "20261001_A Economia do Capital Cultural",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "alienação, artífice, capital cultural, cultura, Estudos Culturais, ética, pensamento, Pierre Bourdieu, Raymond Williams, Stuart Hall",
-      "slug": "20261001_A Economia do Capital Cultural"
+      "title": "A Economia do Capital Cultural",
+      "date": "2026-10-01",
+      "summary": "Carta fictícia a um artífice explicando em que consiste o capital cultural.",
+      "image": "CartaArtifice.jpg"
     },
     {
       "path": "/md/oficina/CCS/20260929_Estudos Críticos do Código_ A Hermenêutica do Software.md",
+      "slug": "20260929_Estudos Críticos do Código_ A Hermenêutica do Software",
       "section": "oficina",
       "subfolder": "CCS",
       "category": "cccs",
       "tags": "Critical Code Studies, Estudos Culturais, humanidades digitais, software",
-      "slug": "20260929_Estudos Críticos do Código_ A Hermenêutica do Software"
+      "title": "Estudos Críticos do Código: A Hermenêutica do Software",
+      "date": "2026-09-29",
+      "summary": "Os Estudos Críticos do Código (Critical Code Studies — CCS) constituem um campo interdisciplinar dedicado à interpretação do código informático",
+      "image": "CriticalCodeStudies.png"
     },
     {
       "path": "/md/corpus/colheita/20260929_Caso de Estudo_ o Artífice na Bauhaus.md",
+      "slug": "20260929_Caso de Estudo_ o Artífice na Bauhaus",
       "section": "corpus",
       "subfolder": "colheita",
       "category": "colheita",
       "tags": "arte, artífice, Bauhaus, Design, Walter Gropius",
-      "slug": "20260929_Caso de Estudo_ o Artífice na Bauhaus"
+      "title": "Caso de Estudo: o Artífice na Bauhaus",
+      "date": "2026-09-29",
+      "summary": "O papel central do Artifice na escola de artes Bauhaus e a sua formação.",
+      "image": "bauhaus.jpg"
     },
     {
       "path": "/md/corpus/colheita/20260928_O Artífice - na união da mão com a mente.md",
+      "slug": "20260928_O Artífice - na união da mão com a mente",
       "section": "corpus",
       "subfolder": "colheita",
       "category": "colheita",
       "tags": "artefacto, artífice, obra de arte, pensamento",
-      "slug": "20260928_O Artífice - na união da mão com a mente"
+      "title": "O Artífice - na união da mão com a mente.",
+      "date": "2026-09-28",
+      "summary": "Definição e caracterização do artífice na sua prática.",
+      "image": "Artifice.jpg"
     },
     {
       "path": "/md/oficina/HD/20260920_Oficina.md",
+      "slug": "20260920_Oficina",
       "section": "oficina",
       "subfolder": "HD",
       "category": "humanidades digitais",
       "tags": "",
-      "slug": "20260920_Oficina"
+      "title": "Oficina",
+      "date": "2026-09-20",
+      "summary": "Fundamentos da linguagem natural, da linguagem artificial e da linguagem informática; campos de estudo das Humanidades Digitais; alguns recursos.",
+      "image": ""
     },
     {
       "path": "/md/corpus/semente/20260911_Nomear a realidade.md",
+      "slug": "20260911_Nomear a realidade",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "aforismos, realidade",
-      "slug": "20260911_Nomear a realidade"
+      "title": "Nomear a realidade",
+      "date": "2026-09-11",
+      "summary": "aforismo",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260910_Não estás aqui para pensar.md",
+      "slug": "20260910_Não estás aqui para pensar",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "hierarquias, pensamento, trabalho",
-      "slug": "20260910_Não estás aqui para pensar"
+      "title": "Não estás aqui para pensar",
+      "date": "2026-09-10",
+      "summary": "O pensamento como matéria de contrabando.",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260909_Catecismo do carrasco.md",
+      "slug": "20260909_Catecismo do carrasco",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "alienação, capitalismo",
-      "slug": "20260909_Catecismo do carrasco"
+      "title": "Catecismo do carrasco",
+      "date": "2026-09-09",
+      "summary": "Reflexão sobre o cinismo burguês e a alienação operária.",
+      "image": ""
     },
     {
       "path": "/md/corpus/semente/20260903_O som do tambor.md",
+      "slug": "20260903_O som do tambor",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "aforismos",
-      "slug": "20260903_O som do tambor"
+      "title": "O som do tambor",
+      "date": "2026-09-03",
+      "summary": "Aforismo",
+      "image": ""
     },
     {
       "path": "/md/corpus/semente/20260903_Homo faber.md",
+      "slug": "20260903_Homo faber",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "",
-      "slug": "20260903_Homo faber"
+      "title": "Homo faber",
+      "date": "2026-09-03",
+      "summary": "descrição sintética",
+      "image": ""
     },
     {
       "path": "/md/corpus/semente/20260903_Esquecimento absoluto.md",
+      "slug": "20260903_Esquecimento absoluto",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "aforismos, memória",
-      "slug": "20260903_Esquecimento absoluto"
+      "title": "Esquecimento absoluto.",
+      "date": "2026-09-03",
+      "summary": "Aforismo.",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260903_Corpos Dispersos na Noite.md",
+      "slug": "20260903_Corpos Dispersos na Noite",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "Chantal Akerman, cinema",
-      "slug": "20260903_Corpos Dispersos na Noite"
+      "title": "Corpos Dispersos na Noite",
+      "date": "2026-09-03",
+      "summary": "Manifestação sobre o filme Toute une nuit, de Chantal Akerman (1982).",
+      "image": "TouteUneNuit.jpg"
     },
     {
       "path": "/md/corpus/semente/20260903_A vida é feita de actos concretos.md",
+      "slug": "20260903_A vida é feita de actos concretos",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "aforismos",
-      "slug": "20260903_A vida é feita de actos concretos"
+      "title": "A vida é feita de actos concretos",
+      "date": "2026-09-03",
+      "summary": "Aforismo",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260827_Um grito que corta.md",
+      "slug": "20260827_Um grito que corta",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "dor, lírica, memória, poema, poesia",
-      "slug": "20260827_Um grito que corta"
+      "title": "Um grito que corta",
+      "date": "2026-08-27",
+      "summary": "Poema sobre os efeitos da memória.",
+      "image": "grito.jpg"
     },
     {
       "path": "/md/corpus/tintura/20260815_Escarafunchar o passado.md",
+      "slug": "20260815_Escarafunchar o passado",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "auto-etnografia, micro-prosa",
-      "slug": "20260815_Escarafunchar o passado"
+      "title": "Escarafunchar o passado",
+      "date": "2026-08-15",
+      "summary": "Procura existencial e ontológica.",
+      "image": "kazuo-ohno.jpg"
     },
     {
       "path": "/md/corpus/tintura/20260814_Lençóis alheios.md",
+      "slug": "20260814_Lençóis alheios",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "auto-etnografia, micro-conto",
-      "slug": "20260814_Lençóis alheios"
+      "title": "Lençóis alheios",
+      "date": "2026-08-14",
+      "summary": "Memórias de saudade.",
+      "image": ""
     },
     {
       "path": "/md/corpus/semente/20260812_Página setenta e seis.md",
+      "slug": "20260812_Página setenta e seis",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "aforismos",
-      "slug": "20260812_Página setenta e seis"
+      "title": "Página setenta e seis",
+      "date": "2026-08-12",
+      "summary": "``` Foca-te no chão que pisas. Tens 120 euros e o teu cérebro. É mais do que muitos têm ao começar a página 76. ```",
+      "image": "pagina76.png"
     },
     {
       "path": "/md/corpus/semente/20260730_Sim, chefe!.md",
+      "slug": "20260730_Sim, chefe!",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "aforismos",
-      "slug": "20260730_Sim, chefe!"
+      "title": "Sim, chefe!",
+      "date": "2026-07-30",
+      "summary": "Método prático de sobrevivência.",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260730_Sexta na Garagem.md",
+      "slug": "20260730_Sexta na Garagem",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "micro-ficção, sátira",
-      "slug": "20260730_Sexta na Garagem"
+      "title": "Sexta na Garagem",
+      "date": "2026-07-30",
+      "summary": "Programação para evento cultural imaginário.",
+      "image": ""
     },
     {
       "path": "/md/corpus/semente/20260730_O local de trabalho como dojo mental.md",
+      "slug": "20260730_O local de trabalho como dojo mental",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
-      "tags": "\"aforismos\"",
-      "slug": "20260730_O local de trabalho como dojo mental"
+      "tags": "aforismos",
+      "title": "O local de trabalho como dojo mental",
+      "date": "2026-07-30",
+      "summary": "Reflexão sobre o local de trabalho.",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260730_Angélica.md",
+      "slug": "20260730_Angélica",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "micro-ficção",
-      "slug": "20260730_Angélica"
+      "title": "Angélica",
+      "date": "2026-07-30",
+      "summary": "Angélica senta-se direita, inspira fechando os olhos e aguarda. Já teve outras experiências mas optou por se render à doçura feminina pelo modo aberto como deseja. Agora quebra a rotina e decide a",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260730_Abraco_o_Momento.md",
+      "slug": "20260730_Abraco_o_Momento",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
-      "tags": "micro-ficção, --",
-      "slug": "20260730_Abraco_o_Momento"
+      "tags": "micro-ficção",
+      "title": "Abraço o momento",
+      "date": "2026-07-30",
+      "summary": "Retrato rústico",
+      "image": "janela.jpg"
     },
     {
       "path": "/md/corpus/colheita/20260720_Relatório operacional - 2072026 _.md",
+      "slug": "20260720_Relatório operacional - 2072026 _",
       "section": "corpus",
       "subfolder": "colheita",
       "category": "colheita",
       "tags": "curadoria, Pixies, tradução",
-      "slug": "20260720_Relatório operacional - 2072026 _"
+      "title": "Relatório operacional - 20/7/2026 :",
+      "date": "2026-07-20",
+      "summary": "Trilogia Videográfica - curadoria, tradução e legendagem de alguns videoclipes da banda musical Pixies.",
+      "image": "Logo_Pixies.jpg"
     },
     {
       "path": "/md/corpus/colheita/20260301_O Corpo é um Arquivo Fluido.md",
+      "slug": "20260301_O Corpo é um Arquivo Fluido",
       "section": "corpus",
       "subfolder": "colheita",
       "category": "colheita",
       "tags": "cinema, escrita corpórea, feminismo, Kristen Stewart, trauma",
-      "slug": "20260301_O Corpo é um Arquivo Fluido"
+      "title": "O Corpo é um Arquivo Fluido",
+      "date": "2026-03-01",
+      "summary": "Apreciação do filme A Cronologia da  Água (2025).",
+      "image": "cronologiadaagua.jpg"
     },
     {
       "path": "/md/corpus/tintura/20260223_A máscara.md",
+      "slug": "20260223_A máscara",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "auto-etnografia, micro-ficção",
-      "slug": "20260223_A máscara"
+      "title": "A máscara",
+      "date": "2026-02-23",
+      "summary": "A máscara não é tecido mas uma liga de dever e silêncio moldada no rosto. Quando o estojo de facas se abre, a angústia e a devoção respiram no mesmo fôlego: o aperto no peito que se entrega ao fogo,",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260222_Caravela sob o brilho do sol.md",
+      "slug": "20260222_Caravela sob o brilho do sol",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "poema",
-      "slug": "20260222_Caravela sob o brilho do sol"
+      "title": "Caravela sob o brilho do sol",
+      "date": "2026-02-22",
+      "summary": "Poema nos primeiros dias de sol.",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260220_O Copo de Água.md",
+      "slug": "20260220_O Copo de Água",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "prosa poética",
-      "slug": "20260220_O Copo de Água"
+      "title": "O Copo de Água",
+      "date": "2026-02-20",
+      "summary": "Reflexão sobre a dignidade de um copo de água.",
+      "image": "CopoAgua.png"
     },
     {
       "path": "/md/corpus/tintura/20260215_A Verdade nas Mãos_ O que o Gás não Queima.md",
+      "slug": "20260215_A Verdade nas Mãos_ O que o Gás não Queima",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "auto-etnografia, Culinária, gastronomia, memória, micro-ficção, Sardinha, ShowCooking",
-      "slug": "20260215_A Verdade nas Mãos_ O que o Gás não Queima"
+      "title": "A Verdade nas Mãos: O que o Gás não Queima",
+      "date": "2026-02-15",
+      "summary": "Relato no show cooking.",
+      "image": "sardinha-na-grelha.jpg"
     },
     {
       "path": "/md/corpus/tintura/20260212_A resistência é compasso.md",
+      "slug": "20260212_A resistência é compasso",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "auto-etnografia",
-      "slug": "20260212_A resistência é compasso"
+      "title": "A resistência é compasso",
+      "date": "2026-02-12",
+      "summary": "O cansaço provoca o desgaste da percepção; o momento em que a ferramenta deixa de ser corpo e volta a ser metal. É o ruído que ameaça a unidade. A resposta é bruta: o café e o tabaco para mascarar a",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260211_O dia não foi uma construção.md",
+      "slug": "20260211_O dia não foi uma construção",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "auto-etnografia",
-      "slug": "20260211_O dia não foi uma construção"
+      "title": "O dia não foi uma construção",
+      "date": "2026-02-11",
+      "summary": "Registo de um dia dificil.",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260210_Prumo.md",
+      "slug": "20260210_Prumo",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "prosa poética",
-      "slug": "20260210_Prumo"
+      "title": "Prumo",
+      "date": "2026-02-10",
+      "summary": "Localização existencial da alma.",
+      "image": "prumo.png"
     },
     {
       "path": "/md/corpus/tintura/20260209_A Ceia do Shokunin.md",
+      "slug": "20260209_A Ceia do Shokunin",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "haiku, poema",
-      "slug": "20260209_A Ceia do Shokunin"
+      "title": "A Ceia do Shokunin",
+      "date": "2026-02-09",
+      "summary": "Hayku gastronómico.",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20260204_Gastronomia do Abjecto.md",
+      "slug": "20260204_Gastronomia do Abjecto",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "ensaio, estética, gastronomia, manifesto",
-      "slug": "20260204_Gastronomia do Abjecto"
+      "title": "Gastronomia do Abjecto",
+      "date": "2026-02-04",
+      "summary": "Um Manifesto interdisciplinar sobre a Gastronomia do Abjecto, produzida por IA generativa",
+      "image": ""
     },
     {
       "path": "/md/corpus/tintura/20250807_Iluminas.md",
+      "slug": "20250807_Iluminas",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "auto-etnografia, micro-prosa",
-      "slug": "20250807_Iluminas"
+      "title": "Iluminas",
+      "date": "2025-08-07",
+      "summary": "Recordação e desejo.",
+      "image": "iluminas.jpg"
     },
     {
       "path": "/md/corpus/colheita/20250322_Para que serve um crítico literário.md",
+      "slug": "20250322_Para que serve um crítico literário",
       "section": "corpus",
       "subfolder": "colheita",
       "category": "colheita",
       "tags": "crítica literária, estudos literários, humanidades",
-      "slug": "20250322_Para que serve um crítico literário"
+      "title": "Para que serve um crítico literário?",
+      "date": "2025-03-22",
+      "summary": "Considerações sobre o papel e função do crítico literário.",
+      "image": "critico.jpg"
     },
     {
       "path": "/md/corpus/colheita/20250322_Notas introdutórias à questão do cânone.md",
+      "slug": "20250322_Notas introdutórias à questão do cânone",
       "section": "corpus",
       "subfolder": "colheita",
       "category": "colheita",
       "tags": "cânone literário, estudos literários, humanidades, literatura",
-      "slug": "20250322_Notas introdutórias à questão do cânone"
+      "title": "Notas introdutórias à questão do cânone",
+      "date": "2025-03-22",
+      "summary": "Considerações acerca do cânone literário ocidental.",
+      "image": "canone.jpg"
     },
     {
       "path": "/md/corpus/tintura/20240708_Previsões para a segunda volta das eleições francesas de 2024.md",
+      "slug": "20240708_Previsões para a segunda volta das eleições francesas de 2024",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "sátira",
-      "slug": "20240708_Previsões para a segunda volta das eleições francesas de 2024"
+      "title": "Previsões para a segunda volta das eleições francesas de 2024",
+      "date": "2024-07-08",
+      "summary": "Reacção às eleições francesas de 2024.",
+      "image": "Liberdade.jpg"
     },
     {
       "path": "/md/corpus/tintura/20240702_O mundo recusou-te.md",
+      "slug": "20240702_O mundo recusou-te",
       "section": "corpus",
       "subfolder": "tintura",
       "category": "tintura",
       "tags": "elegia, micro-prosa",
-      "slug": "20240702_O mundo recusou-te"
+      "title": "O mundo recusou-te",
+      "date": "2024-07-02",
+      "summary": "Meditação sobre a passagem da vida e da sua conclusão.",
+      "image": "LMinster.jpg"
     },
     {
       "path": "/md/corpus/colheita/20240611_Dos maus-tratos a animais.md",
+      "slug": "20240611_Dos maus-tratos a animais",
       "section": "corpus",
       "subfolder": "colheita",
       "category": "colheita",
       "tags": "animais, natureza",
-      "slug": "20240611_Dos maus-tratos a animais"
+      "title": "Dos maus-tratos a animais",
+      "date": "2024-06-11",
+      "summary": "Pequeno artigo sobre a relação pouco pacífica entre os animais e os humanos.",
+      "image": ""
     },
     {
       "path": "/md/corpus/colheita/20230614_O Sangue Negro de Noémia de Sousa.md",
+      "slug": "20230614_O Sangue Negro de Noémia de Sousa",
       "section": "corpus",
       "subfolder": "colheita",
       "category": "colheita",
       "tags": "feminismo, humanidades, lieratura africana, poesia",
-      "slug": "20230614_O Sangue Negro de Noémia de Sousa"
+      "title": "O Sangue Negro de Noémia de Sousa",
+      "date": "2023-06-14",
+      "summary": "A importância de Noémia de Sousa no universo literário de expressão feminina em Moçambique.",
+      "image": "noemiadesousa.png"
     },
     {
       "path": "/md/escola/EstudosLiterarios/20190809_Modos de Discurso e Géneros Literários.md",
+      "slug": "20190809_Modos de Discurso e Géneros Literários",
       "section": "escola",
       "subfolder": "EstudosLiterarios",
-      "category": "",
+      "category": "estudos literários",
       "tags": "estudos literários, humanidades",
-      "slug": "20190809_Modos de Discurso e Géneros Literários"
+      "title": "Modos de Discurso e Géneros Literários",
+      "date": "2019-08-09",
+      "summary": "Os modos são categorias de discurso, abstractas e constantes ao longo da história, usualmente entendidas como modos lírico, narrativo ou dramático.",
+      "image": ""
     },
     {
       "path": "/md/escola/EstudosLiterarios/20190809_Geração Literária e Ideologia.md",
+      "slug": "20190809_Geração Literária e Ideologia",
       "section": "escola",
       "subfolder": "EstudosLiterarios",
       "category": "colheita",
       "tags": "estudos literários, humanidades",
-      "slug": "20190809_Geração Literária e Ideologia"
+      "title": "Geração Literária e Ideologia",
+      "date": "2019-08-09",
+      "summary": "A literatura é um fenómeno histórico da sociedade humana, e a confrontação inter-geracional é um factor de dinamização do processo literário que ajuda a explicar o devir da evolução literária.",
+      "image": ""
     },
     {
       "path": "/md/corpus/colheita/20151227_FrankLloydWright.md",
+      "slug": "20151227_FrankLloydWright",
       "section": "corpus",
       "subfolder": "colheita",
       "category": "colheita",
       "tags": "arquitectura, arte, história",
-      "slug": "20151227_FrankLloydWright"
+      "title": "Frank Lloyd Wright",
+      "date": "2015-12-27",
+      "summary": "Biografia condensada do arquitecto Frank Lloyd Wright.",
+      "image": ""
     },
     {
       "path": "/md/oficina/20150119_Configuração de IP para redes privadas.md",
+      "slug": "20150119_Configuração de IP para redes privadas",
       "section": "oficina",
       "subfolder": "",
       "category": "oficina",
       "tags": "network",
-      "slug": "20150119_Configuração de IP para redes privadas"
+      "title": "Configuração de IP para redes privadas",
+      "date": "2015-01-19",
+      "summary": "RESUMO DOS ENDEREÇOS; CLASSES e Mascaras de rede por defefeito",
+      "image": ""
     },
     {
       "path": "/md/oficina/2013-11-09_Minha relação informática - apresentação e intensões.md",
+      "slug": "2013-11-09_Minha relação informática - apresentação e intensões",
       "section": "oficina",
       "subfolder": "",
       "category": "oficina",
       "tags": "GNU/Linux",
-      "slug": "2013-11-09_Minha relação informática - apresentação e intensões"
+      "title": "Minha relação informática - apresentação e intensões",
+      "date": "2013-11-09",
+      "summary": "Sou um utilizador do sistema operativo GNU/Linux desde 1999: Comecei por utilizar a versão da COREL, pelo que rapidamente passei a usar a distribuição Debian, à qual me mantive fiel",
+      "image": ""
     },
     {
       "path": "/md/corpus/colheita/20080109_DiasDoSol.md",
+      "slug": "20080109_DiasDoSol",
       "section": "corpus",
       "subfolder": "colheita",
       "category": "colheita",
       "tags": "espiritualidade",
-      "slug": "20080109_DiasDoSol"
+      "title": "DIAS DO SOL",
+      "date": "2008-01-09",
+      "summary": "Gráfico do ciclo solar.",
+      "image": "DiasDoSol.jpg"
     },
     {
       "path": "/md/oficina/20071130_DEBIAN - LINUX.md",
+      "slug": "20071130_DEBIAN - LINUX",
       "section": "oficina",
       "subfolder": "",
       "category": "oficina",
       "tags": "GNU/Linux",
-      "slug": "20071130_DEBIAN - LINUX"
+      "title": "DEBIAN - LINUX",
+      "date": "2007-11-30",
+      "summary": "A comunidade que forma o Projeto Debian tem por objectivo criar um S.O. livre.Este sistema operacional chama-se Debian GNU/Linux, ou simplesmente Debian.",
+      "image": ""
     }
   ]
 }
