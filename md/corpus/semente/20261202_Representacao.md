@@ -1,5 +1,5 @@
 ---
-title: "A representação" 
+title: "Representação" 
 date: 02-12-2026
 author: "Paulo" 
 category: "semente" 
