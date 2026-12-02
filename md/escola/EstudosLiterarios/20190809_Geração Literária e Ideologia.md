@@ -7,7 +7,7 @@ summary: "A literatura é um fenómeno histórico da sociedade humana, e a confr
 tags:
   - "estudos literários"
   - "humanidades"
-category: "Colheita"
+category: "Estudos Literários"
 ---
 
 A literatura é um fenómeno histórico da sociedade humana, e a confrontação inter-geracional é um factor de dinamização do processo literário que ajuda a explicar o devir da evolução literária. Os novos autores necessitam de competir pelo seu espaço, em confronto com o poder instalado no campo literário.
