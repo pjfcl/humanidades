@@ -173,9 +173,11 @@ function normalizarEntradaManifesto(item) {
 
 function ordenarArtigos(lista) {
     return [...lista].sort((a, b) => {
-        const diff = dataParaTimestamp(b.meta.date) - dataParaTimestamp(a.meta.date);
+        const artA = a && a.artigo ? a.artigo : a;
+        const artB = b && b.artigo ? b.artigo : b;
+        const diff = dataParaTimestamp(artB?.meta?.date) - dataParaTimestamp(artA?.meta?.date);
         if (diff !== 0) return diff;
-        return String(b.slug).localeCompare(String(a.slug));
+        return String(artB?.slug || '').localeCompare(String(artA?.slug || ''));
     });
 }
 
@@ -207,7 +209,7 @@ async function carregarIndicePesquisa() {
     }
 
     _cache.searchIndex = (async () => {
-        const res = await fetch(resolverUrl('search-index.json'));
+        const res = await fetch(resolverUrl('search-index.json'), { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP ${res.status} ao carregar search-index.json`);
         const data = await res.json();
         return Array.isArray(data) ? data : [];
@@ -537,8 +539,9 @@ async function executarPesquisa(termo) {
         console.error('[Scriptorium] Erro na pesquisa:', e);
         const containerResultados = document.getElementById('resultados-pesquisa');
         if (containerResultados) {
+            const detalhe = e && e.message ? ` (${escapeHtml(e.message)})` : '';
             containerResultados.innerHTML = `
-                <p class="font-mono" style="font-size: 0.85rem; color: var(--accent-color);">Erro ao processar o índice de pesquisa.</p>
+                <p class="font-mono" style="font-size: 0.85rem; color: var(--accent-color);">Erro ao processar o índice de pesquisa${detalhe}.</p>
             `;
         }
     }
