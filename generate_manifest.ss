@@ -85,10 +85,10 @@
          (string=? prefix (substring str 0 plen)))))
 
 (define (string-suffix? suffix str)
-  (let ((slen (string-length suffix))
-        (len (string-length str)))
-    (and (>= len slen)
-         (string=? suffix (substring str (- len slen) len)))))
+  (let ((plen (string-length suffix))
+        (slen (string-length str)))
+    (and (>= slen plen)
+         (string=? suffix (substring str (- slen plen) slen)))))
 
 (define (hex-digit n)
   (string-ref "0123456789abcdef" (bitwise-and n #xf)))
@@ -299,7 +299,7 @@
                        (let* ((len (string-length item-str))
                               (slug (substring item-str 0 (- len 3)))
                               (web-path (string-append "/" path)))
-                         (if (string=? slug "teste")
+                         (if (string-ci=? slug "teste")
                              (loop (cdr lst) current-acc)
                              (let* ((file-content (or (read-file-string path) ""))
                                     (split (split-frontmatter-and-body file-content))
@@ -406,12 +406,14 @@
 
 (define (generate-manifest)
   (printf "A iniciar varredura recursiva completa do Scriptorium em Chez Scheme...~n")
-  (let ((entries '()))
-    (for-each
-      (lambda (sec)
-        (set! entries (scan-directory (string-append "md/" sec) sec "" entries)))
-      '("corpus" "oficina" "escola" "sobre"))
-
+  (let* ((sections '("corpus" "oficina" "escola" "sobre"))
+         (entries
+          (let loop ((secs sections) (acc '()))
+            (if (null? secs)
+                acc
+                (let ((sec (car secs)))
+                  (loop (cdr secs)
+                        (scan-directory (string-append "md/" sec) sec "" acc)))))))
     (let ((sorted-entries (sort entry>? entries)))
       (write-manifest-file "manifest-all.json" sorted-entries)
       (printf "manifest-all.json gerado com sucesso (~a artigos)!~n" (length sorted-entries))
@@ -437,5 +439,5 @@
         (write-manifest-file "manifest.json" light-entries)
         (printf "manifest.json leve gerado com sucesso (~a artigos)!~n" (length light-entries))))))
 
-(guard (con [else (begin (display "Erro fatal na geração dos manifestos.\n") (print-condition con) (exit 255))])
+(guard (con [else (begin (display "Erro fatal na geração dos manifestos.\n") (display-condition con) (exit 255))])
   (generate-manifest))
