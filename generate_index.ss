@@ -85,10 +85,10 @@
          (string=? prefix (substring str 0 plen)))))
 
 (define (string-suffix? suffix str)
-  (let ((slen (string-length suffix))
-        (len (string-length str)))
-    (and (>= len slen)
-         (string=? suffix (substring str (- len slen) len)))))
+  (let ((plen (string-length suffix))
+        (slen (string-length str)))
+    (and (>= slen plen)
+         (string=? suffix (substring str (- slen plen) slen)))))
 
 (define (hex-digit n)
   (string-ref "0123456789abcdef" (bitwise-and n #xf)))
@@ -316,7 +316,7 @@
                      (loop (cdr lst) (scan-index-dir path next-section next-sub current-acc))))
                   ((and (file-regular? path) (string-suffix? ".md" item-str))
                    (let ((slug (substring item-str 0 (- (string-length item-str) 3))))
-                     (if (string=? slug "teste")
+                     (if (string-ci=? slug "teste")
                          (loop (cdr lst) current-acc)
                          (let* ((raw-content (read-file-string path))
                                 (split (split-frontmatter-and-body raw-content))
@@ -419,5 +419,5 @@
       'replace)
     (printf "search-index.json atualizado com sucesso.~n")))
 
-(guard (con [else (begin (display "Erro fatal na geração do índice:\n") (print-condition con) (exit 255))])
+(guard (con [else (begin (display "Erro fatal na geração do índice:\n") (display-condition con) (exit 255))])
   (generate-index))
