@@ -1,6 +1,18 @@
 {
   "artigos": [
     {
+      "path": "/md/corpus/semente/simoneWeil.md",
+      "slug": "simoneWeil",
+      "section": "corpus",
+      "subfolder": "semente",
+      "category": "semente",
+      "tags": "",
+      "title": "Luta pela dignidade humana",
+      "date": "2026-12-05",
+      "summary": "Simone Weil propõe lutar pela dignidade de quem obedece.",
+      "image": "SimoneWeil_AI.jpg"
+    },
+    {
       "path": "/md/corpus/semente/20261202_Representacao.md",
       "slug": "20261202_Representacao",
       "section": "corpus",
