@@ -1,16 +1,16 @@
 {
   "artigos": [
     {
-      "path": "/md/corpus/semente/20261202_Representacao.md",
-      "slug": "20261202_Representacao",
+      "path": "/md/corpus/semente/simoneWeil.md",
+      "slug": "simoneWeil",
       "section": "corpus",
       "subfolder": "semente",
       "category": "semente",
       "tags": "",
-      "title": "Representação",
-      "date": "2026-12-02",
-      "summary": "Em que consiste a Representação nos Estudos Culturais.",
-      "image": ""
+      "title": "Luta pela dignidade humana",
+      "date": "2026-12-05",
+      "summary": "Simone Weil propõe lutar pela dignidade de quem obedece.",
+      "image": "SimoneWeil_AI.jpg"
     },
     {
       "path": "/md/sobre/20261029_intro.md",
