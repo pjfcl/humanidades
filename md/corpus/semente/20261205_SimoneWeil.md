@@ -2,7 +2,7 @@
 Title: "Luta pela dignidade humana"
 Date: 2026-12-05
 Category: Semente
-Summary: "Simone Weil propõe lutar pela dignidade de quem obedece."
+Summary: "Simone Weil propôs lutar pela dignidade de quem obedece."
 Image: SimoneWeil_AI.jpg
 ---
 
