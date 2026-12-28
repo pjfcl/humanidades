@@ -6,10 +6,9 @@ Summary: "​O ponto de contacto mais profundo entre os dois é o combate à ide
 Image: Fisher&Mieville.jpg
 ---
 
+O *Weird*, o *Eerie* e o Estranhamento Urbano: Mark Fisher e China Miéville
 
-​# O *Weird*, o *Eerie* e o Estranhamento Urbano: Mark Fisher e China Miéville
-
-## Síntese / Argumento Central
+## Argumento Central
 Tanto Mark Fisher (na teoria crítica e no ensaio) como China Miéville (na ficção especulativa e no marxismo literário) resgatam o *weird* e o estranho não como escapismo de género, mas como **ferramentas de diagnóstico político**.
 
 * **Fisher (*The Weird and the Eerie*):** distingue o *weird* (a presença daquilo que «não devia estar ali», quebrando as leis do familiar) do *eerie* (a ausência onde deveria haver presença, ou a dúvida sobre que tipo de agência está a operar — p. ex., o capital como força impessoal e invisível).
@@ -17,6 +16,6 @@ Tanto Mark Fisher (na teoria crítica e no ensaio) como China Miéville (na fic�
 
 A convergência entre ambos é o combate à ilusão de que o presente é «normal» ou inevitável: Miéville constrói a paisagem ficcional onde a fissura se torna visível; Fisher fornece o léxico crítico para a nomear.
 
-## Tensões / Contradições
+## Tensões e Contradições
 * **Realismo vs. especulação:** enquanto Fisher opera sobre fenómenos culturais concretos (cinema, música, burocracia, saúde mental) para expor o *realismo capitalista*, Miéville recorre à hipérbole especulativa (cidades-monstro, fronteiras cognitivas) — o que levanta a questão de qual dos registos evita melhor a estetização do problema.
 * **Agência do *eerie*:** em Fisher, o *eerie* oscila entre o fascinante e o paralisante (a sensação de não haver «ninguém ao leme»); já na tradição marxista mais organizada de Miéville, existe uma pressão constante para reconverter essa opacidade em conflito político legível e material.
