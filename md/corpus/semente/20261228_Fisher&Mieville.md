@@ -9,7 +9,7 @@ Image: Fisher&Mieville.jpg
 O *Weird*, o *Eerie* e o Estranhamento Urbano: Mark Fisher e China Miéville
 
 ## Argumento Central
-Tanto Mark Fisher (na teoria crítica e no ensaio) como China Miéville (na ficção especulativa e no marxismo literário) resgatam o *weird* e o estranho não como escapismo de género, mas como **ferramentas de diagnóstico político**.
+Tanto Mark Fisher (na teoria crítica e no ensaio) como China Miéville (na ficção especulativa e no marxismo literário) resgatam o *weird* e o estranho como **ferramentas de diagnóstico político**.
 
 * **Fisher (*The Weird and the Eerie*):** distingue o *weird* (a presença daquilo que «não devia estar ali», quebrando as leis do familiar) do *eerie* (a ausência onde deveria haver presença, ou a dúvida sobre que tipo de agência está a operar — p. ex., o capital como força impessoal e invisível).
 * **Miéville (*New Weird* / *The City & The City*):** usa o estranhamento cognitivo para desnaturalizar o espaço urbano, a lei e a classe. Em *The City & The City*, duas cidades ocupam o mesmo espaço físico e os habitantes são treinados para «não ver» (*unsee*) o outro lado — uma metáfora cirúrgica da segregação espacial e da cegueira ideológica.
