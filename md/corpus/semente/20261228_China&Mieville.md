@@ -1,0 +1,1 @@
+​O ponto de contacto mais profundo entre os dois é o combate à ideia de que o mundo atual é «normal» ou inevitável
