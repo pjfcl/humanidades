@@ -2,7 +2,7 @@
 Title: "Encontros entre Fisher e Miéville."
 Date: 2026-12-05
 Category: Semente
-Summary: "​O ponto de contacto mais profundo entre os dois é o combate à ideia de que o mundo atual é «normal» ou inevitável."
+Summary: "​O ponto de contacto mais profundo entre os dois é o combate à ideia de que o mundo actual é «normal» ou inevitável."
 Image: Fisher&Mieville.jpg
 ---
 
