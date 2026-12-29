@@ -32,7 +32,7 @@ Para que a «história de produto» ou a «entrevista ao chefe» soem fluídas, 
 
 Escrever contra essa higienização estética não exige abandonar os géneros da *food writing* — nem transformar todo o texto num manifesto abstracto. O desafio real é usar a própria legibilidade desses formatos como ponto de entrada para o que eles costumam esconder: descrever o produto sem apagar o corpo que o preparou; contar o lugar sem ignorar a divisão de espaço entre quem consome e quem serve.
 
-Uma gastronomia escrita apenas a partir da sala ou do caderno de imprensa é uma literatura de superfície. Se uma guerra de classes se trava enquanto apenas um dos lados assume que está em combate, na escrita sobre comida essa assimetria vê-se naquilo que fica de fora: a bancada limpa não apaga a história do turno — apenas decide quem merece ser lembrado quando o serviço termina.
+Uma gastronomia escrita apenas a partir da sala ou do caderno de imprensa é uma literatura de superfície. Se uma guerra de classes se trava enquanto apenas um dos lados assume que está em combate, na escrita sobre comida essa assimetria vê-se naquilo que fica de fora: a bancada limpa não apaga a história do turno — apenas decide quem será lembrado quando o serviço termina.
 
 ## Referências
 1. Fisher, M. (2018). *K-Punk: The collected and unpublished writings of Mark Fisher (2004–2016)* (D. Ambrose, Ed.). Repeater Books.
