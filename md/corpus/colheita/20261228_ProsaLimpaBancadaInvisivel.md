@@ -16,7 +16,7 @@ tags:
   - auto-etnografia
 local_ref: Portugal
 author: Paulo Furtado Lopes
-image:
+image: BancadaInvisivel.md
 ---
 
 
