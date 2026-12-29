@@ -1,6 +1,6 @@
 ---
 id: e_20261229_01
-titulo: A prosa limpa e a bancada invisível
+title: A prosa limpa e a bancada invisível
 sumario: Tensão entre os géneros canónicos da escrita gastronómica e o trabalho invisível que sustenta a cozinha.
 created_at: 2026-12-29
 updated_at: 2026-12-29
