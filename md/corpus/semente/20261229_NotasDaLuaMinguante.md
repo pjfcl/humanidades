@@ -10,4 +10,4 @@ image:
 
 1. A disponibilidade militante não se mede apenas por convicção moral, mas por tempo, salário, mobilidade, exaustão física e obrigações de subsistência.
 
-2. O <eu> que entra no terreno não é um sujeito isolado: é um corpo situado numa classe, numa geografia, numa temporalidade e numa rede ideológica/mediática.
+2. Que entra no terreno não é um sujeito isolado: é um corpo situado numa classe, numa geografia, numa temporalidade e numa rede ideológica/mediática.
