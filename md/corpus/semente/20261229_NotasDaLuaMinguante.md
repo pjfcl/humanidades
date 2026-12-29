@@ -8,6 +8,6 @@ summary: Condições de militância do sujeito
 image:
 ---
 
-1. A disponibilidade militante nao se mede apenas por convicÇao moral, mas por tempo, salario, mobilidade, exaustao fisica e obrigaÇoes de subsistencia.
+1. A disponibilidade militante não se mede apenas por convicção moral, mas por tempo, salário, mobilidade, exaustão física e obrigações de subsistência.
 
-2. O <eu> que entra no terreno nao é um sujeito isolado: é um corpo situado numa classe, numa geografia, numa temporalidade e numa rede ideologica/mediatica.
+2. O <eu> que entra no terreno não é um sujeito isolado: é um corpo situado numa classe, numa geografia, numa temporalidade e numa rede ideológica/mediática.
