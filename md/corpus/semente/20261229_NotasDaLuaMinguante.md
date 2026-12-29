@@ -4,7 +4,7 @@ Author: Paulo Furtado Lopes
 date: 2026-12-29
 update:
 category: semente
-summary: Condições de militância do sujeito
+summary: Condições de militância do sujeito.
 image:
 ---
 
