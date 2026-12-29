@@ -1,6 +1,18 @@
 {
   "artigos": [
     {
+      "path": "/md/corpus/semente/20261229_NotasDaLuaMinguante.md",
+      "slug": "20261229_NotasDaLuaMinguante",
+      "section": "corpus",
+      "subfolder": "semente",
+      "category": "semente",
+      "tags": "",
+      "title": "Notas da Lua Minguante",
+      "date": "2026-12-29",
+      "summary": "Condições de militância do sujeito",
+      "image": ""
+    },
+    {
       "path": "/md/corpus/colheita/20261228_ProsaLimpaBancadaInvisivel.md",
       "slug": "20261228_ProsaLimpaBancadaInvisivel",
       "section": "corpus",
