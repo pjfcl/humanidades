@@ -1,6 +1,18 @@
 {
   "artigos": [
     {
+      "path": "/md/corpus/colheita/20261228_ProsaLimpaBancadaInvisivel.md",
+      "slug": "20261228_ProsaLimpaBancadaInvisivel",
+      "section": "corpus",
+      "subfolder": "colheita",
+      "category": "colheita",
+      "tags": "food-writing, trabalho-invisivel, legitimidade, classe, auto-etnografia",
+      "title": "ProsaLimpaBancadaInvisivel",
+      "date": "2026-12-28",
+      "summary": "A escrita gastronómica dominante — aquilo que os manuais de curso e o mercado editorial arrumam em categorias limpas como retratos de restau...",
+      "image": ""
+    },
+    {
       "path": "/md/corpus/semente/20261228_Fisher&Mieville.md",
       "slug": "20261228_Fisher&Mieville",
       "section": "corpus",
