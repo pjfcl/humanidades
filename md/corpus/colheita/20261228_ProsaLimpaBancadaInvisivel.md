@@ -19,7 +19,6 @@ author: Paulo Furtado Lopes
 image:
 ---
 
-# A prosa limpa e a bancada invisível
 
 A escrita gastronómica dominante — aquilo que os manuais de curso e o mercado editorial arrumam em categorias limpas como retratos de restaurantes, entrevistas a chefes, histórias de viagem, textos explicativos ou genealogias de produto — opera através de uma operação silenciosa de seleção: ilumina o resultado, o gesto autoral e o território, mas apaga as condições materiais que tornam o prato possível.
 
