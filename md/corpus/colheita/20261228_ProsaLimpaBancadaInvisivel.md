@@ -20,7 +20,7 @@ image: BancadaInvisivel.jpg
 ---
 
 
-A escrita gastronómica dominante — aquilo que os manuais de curso e o mercado editorial arrumam em categorias limpas como retratos de restaurantes, entrevistas a chefes, histórias de viagem, textos explicativos ou genealogias de produto — opera através de uma operação silenciosa de seleção: ilumina o resultado, o gesto autoral e o território, mas apaga as condições materiais que tornam o prato possível.
+A escrita gastronómica dominante — aquilo que os manuais de curso e o mercado editorial arrumam em categorias limpas como retratos de restaurantes, entrevistas a chefes, histórias de viagem, textos explicativos ou genealogias de produto — opera através de uma seleção silenciosa: ilumina o resultado, o gesto autoral e o território, mas apaga as condições materiais que tornam o prato possível.
 
 A tensão não está em contar histórias sobre comida, mas em saber quem tem direito a aparecer como sujeito dessas histórias e que camada de trabalho é tratada como ruído de fundo.
 
