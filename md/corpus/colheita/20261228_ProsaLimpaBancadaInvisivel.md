@@ -3,7 +3,7 @@ id: e_20261229_01
 title: A prosa limpa e a bancada invisível
 sumario: Tensão entre os géneros canónicos da escrita gastronómica e o trabalho invisível que sustenta a cozinha.
 created_at: 2026-12-28
-updated_at: 2026-12-29
+updated_at: 2026-01-02
 estado: publicado
 canal: gopher, web
 anonimizacao: estrita
@@ -22,7 +22,7 @@ image: BancadaInvisivel.jpg
 
 A escrita gastronómica dominante — aquilo que os manuais de curso e o mercado editorial arrumam em categorias limpas como retratos de restaurantes, entrevistas a chefes, histórias de viagem, textos explicativos ou genealogias de produtos — opera através de uma selecção silenciosa: ilumina o resultado, o gesto autoral e o território, mas apaga as condições materiais que tornam o prato possível.
 
-A questão não está em contar histórias sobre comida, mas saber quem aparece como sujeito dessas histórias e que camada de trabalho é tratada como ruído de fundo.
+A questão não está em contar histórias sobre comida, mas em saber quem aparece como sujeito dessas histórias e que camada de trabalho é tratada como ruído de fundo.
 
 Nos formatos consagrados pela indústria da *food writing*, o prato entra em cena depurado. A cozinha aparece como palco de criação, memória ou *terroir*, nunca como espaço de atrito, repetição ou desgaste físico. Mesmo quando o texto adopta o registo do ensaio ou da reportagem, a estrutura narrativa parece tender a convergir para figuras com autoridade simbólica: o chefe entrevistado, o produtor exemplar, o viajante que descobre o sabor exótico local.
 
